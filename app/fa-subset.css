@@ -1,0 +1,17 @@
+/* Subset of Font Awesome Free 6.4.0 (https://fontawesome.com/license/free).
+   Only the icon classes used in app/ and components/. Add a rule here when a
+   new fa- icon is used, and re-subset the two *-subset.woff2 fonts with
+   fontTools (pyftsubset --unicodes=...) from the full files alongside them. */
+@font-face { font-family: "Font Awesome 6 Free"; font-style: normal; font-weight: 900; font-display: swap; src: url(/fonts/fontawesome/fa-solid-subset.woff2) format("woff2"); }
+@font-face { font-family: "Font Awesome 6 Free"; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/fontawesome/fa-regular-400.woff2) format("woff2"); }
+@font-face { font-family: "Font Awesome 6 Brands"; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/fontawesome/fa-brands-subset.woff2) format("woff2"); }
+.fa, .fas, .far, .fab, .fa-solid, .fa-regular, .fa-brands { -moz-osx-font-smoothing: grayscale; -webkit-font-smoothing: antialiased; display: var(--fa-display, inline-block); font-style: normal; font-variant: normal; line-height: 1; text-rendering: auto; }
+.fa, .fas, .far, .fa-solid, .fa-regular { font-family: "Font Awesome 6 Free"; }
+.fa, .fas, .fa-solid { font-weight: 900; }
+.far, .fa-regular { font-weight: 400; }
+.fab, .fa-brands { font-family: "Font Awesome 6 Brands"; font-weight: 400; }
+.fa-angle-down::before { content: "\f107"; }
+.fa-angle-up::before { content: "\f106"; }
+.fa-xmark::before { content: "\f00d"; }
+.fa-phone-alt::before { content: "\f879"; }
+.fa-bars::before { content: "\f0c9"; }

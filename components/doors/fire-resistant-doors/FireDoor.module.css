@@ -1,0 +1,348 @@
+/* Fire resistant doors page. Palette matches the site's Avada tokens:
+   navy #1c1e36, cream #f5efe9, taupe #847b73, light grey #f2f3f5. */
+
+.section {
+  padding: 72px 0;
+  color: #1c1e36;
+  font-family: Montserrat, Arial, Helvetica, sans-serif;
+}
+.cream { background: #f5efe9; }
+.navy { background: #1c1e36; color: #fff; }
+
+.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.eyebrow {
+  display: block;
+  margin: 0 0 14px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #847b73;
+}
+.navy .eyebrow { color: #cdbfb0; }
+
+.h2 {
+  margin: 0 0 22px;
+  font-family: var(--awb-typography1-font-family, "Playfair Display", Georgia, serif);
+  font-size: clamp(28px, 3.4vw, 40px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-transform: none;
+  color: inherit;
+}
+.h3 {
+  margin: 0 0 8px;
+  font-family: var(--awb-typography1-font-family, "Playfair Display", Georgia, serif);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-transform: none;
+  color: inherit;
+}
+.p {
+  margin: 0 0 16px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: inherit;
+}
+.navy .p { color: #e6e1db; }
+.lead { font-size: 19px; }
+
+.p a, .linkRow a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* two-column text + image */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.splitReverse .media { order: -1; }
+.media { position: relative; }
+.media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 18px 40px rgba(28, 30, 54, 0.18);
+}
+.mediaTag {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  padding: 10px 16px;
+  background: #1c1e36;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+}
+
+/* feature checklist */
+.checks {
+  list-style: none;
+  margin: 8px 0 20px;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.checks li {
+  position: relative;
+  padding: 14px 16px 14px 52px;
+  background: #fff;
+  border: 1px solid #e7dfd6;
+  border-radius: 6px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.checks li::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 17px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #1c1e36;
+}
+.checks li::after {
+  content: "";
+  position: absolute;
+  left: 25px;
+  top: 21px;
+  width: 6px;
+  height: 11px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* ratings table */
+.tableWrap {
+  margin: 12px 0 24px;
+  overflow-x: auto;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(28, 30, 54, 0.1);
+}
+.table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  background: #fff;
+}
+.table th, .table td {
+  padding: 18px 20px;
+  text-align: left;
+  vertical-align: top;
+  font-size: 16px;
+  line-height: 1.55;
+  border-bottom: 1px solid #ece5dd;
+}
+.table thead th {
+  background: #1c1e36;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-bottom: 0;
+}
+.table tbody tr:last-child th, .table tbody tr:last-child td { border-bottom: 0; }
+.rating {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #f5efe9;
+  border-radius: 4px;
+  font-weight: 700;
+  white-space: nowrap;
+  color: #1c1e36;
+}
+
+/* component cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 32px;
+}
+.card {
+  padding: 28px 26px;
+  background: #fff;
+  border-radius: 6px;
+  border-top: 3px solid #1c1e36;
+  box-shadow: 0 8px 24px rgba(28, 30, 54, 0.08);
+}
+.cardNum {
+  display: block;
+  margin-bottom: 12px;
+  font-family: var(--awb-typography1-font-family, "Playfair Display", Georgia, serif);
+  font-size: 34px;
+  line-height: 1;
+  color: #b9ab9c;
+}
+.card p { margin: 0; font-size: 16px; line-height: 1.6; color: #3a3c52; }
+
+/* regulations band over a photo */
+.band {
+  position: relative;
+  padding: 88px 0;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  font-family: Montserrat, Arial, Helvetica, sans-serif;
+}
+.band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(28, 30, 54, 0.94) 0%, rgba(28, 30, 54, 0.78) 100%);
+}
+.band > .wrap { position: relative; max-width: 860px; }
+.callout {
+  margin-top: 24px;
+  padding: 20px 22px;
+  border-left: 4px solid #f5efe9;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* where used */
+.chips {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.chips li {
+  padding: 12px 20px;
+  background: #fff;
+  border: 1px solid #ddd3c8;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* security link buttons */
+.linkRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+.btn, .btnGhost {
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none !important;
+  text-align: center;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.btn { background: #1c1e36; color: #fff !important; border: 1px solid #1c1e36; }
+.btn:hover { background: #847b73; border-color: #847b73; }
+.btnGhost { background: transparent; color: #1c1e36 !important; border: 1px solid #1c1e36; }
+.btnGhost:hover { background: #1c1e36; color: #fff !important; }
+.navy .btn { background: #f5efe9; color: #1c1e36 !important; border-color: #f5efe9; }
+.navy .btn:hover { background: #fff; border-color: #fff; }
+
+/* choosing steps */
+.steps {
+  list-style: none;
+  margin: 32px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+  counter-reset: step;
+}
+.steps li {
+  position: relative;
+  padding: 58px 22px 24px;
+  background: #fff;
+  border: 1px solid #e7dfd6;
+  border-radius: 6px;
+  font-size: 16px;
+  line-height: 1.6;
+  counter-increment: step;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 22px;
+  top: 16px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #1c1e36;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 30px;
+  text-align: center;
+}
+
+/* conclusion */
+.conclusion { text-align: center; }
+.conclusion .wrap { max-width: 780px; }
+.conclusion .linkRow { justify-content: center; }
+
+@media (max-width: 900px) {
+  .section { padding: 52px 0; }
+  .band { padding: 60px 0; }
+  .split { grid-template-columns: 1fr; gap: 32px; }
+  .splitReverse .media { order: 0; }
+}
+
+/* Site-wide Avada heading rules can override inherited colours; pin them. */
+.card h3.h3 {
+  margin: 0 0 8px;
+  color: #1c1e36;
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* Plain bullet pointers (not button-like pills) */
+.bullets {
+  margin: 8px 0 0;
+  padding: 0 0 0 22px;
+  list-style: disc;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.bullets li { margin: 0 0 12px; padding-left: 6px; }
+.bullets li::marker { color: #1c1e36; }
+
+/* Pinned image beside long text: the photo stays in view while the text
+   scrolls, then both release together at the end of the section. */
+.stickySplit { align-items: start; }
+.stickyMedia {
+  position: sticky;
+  top: 110px;
+}
+.stickyMedia img {
+  width: 100%;
+  height: min(72vh, 680px);
+  min-height: 420px;
+  object-fit: cover;
+  object-position: 55% center;
+}
+
+@media (max-width: 900px) {
+  .stickyMedia { position: static; }
+  .stickyMedia img { height: auto; min-height: 0; aspect-ratio: 16 / 9; }
+}

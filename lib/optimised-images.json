@@ -1,0 +1,177 @@
+{
+  "hero-high-security": {
+    "width": 2303,
+    "height": 848,
+    "avif": "/legacy-assets/optimised/hero-high-security-1280.avif 1280w, /legacy-assets/optimised/hero-high-security-1920.avif 1920w, /legacy-assets/optimised/hero-high-security-2303.avif 2303w",
+    "webp": "/legacy-assets/optimised/hero-high-security-1280.webp 1280w, /legacy-assets/optimised/hero-high-security-1920.webp 1920w, /legacy-assets/optimised/hero-high-security-2303.webp 2303w",
+    "src": "/legacy-assets/optimised/hero-high-security-2303.webp",
+    "mobile": {
+      "width": 1080,
+      "height": 720,
+      "avif": "/legacy-assets/optimised/hero-high-security-m-480.avif 480w, /legacy-assets/optimised/hero-high-security-m-750.avif 750w, /legacy-assets/optimised/hero-high-security-m-1080.avif 1080w",
+      "webp": "/legacy-assets/optimised/hero-high-security-m-480.webp 480w, /legacy-assets/optimised/hero-high-security-m-750.webp 750w, /legacy-assets/optimised/hero-high-security-m-1080.webp 1080w",
+      "src": "/legacy-assets/optimised/hero-high-security-m-1080.webp"
+    }
+  },
+  "hero-communal": {
+    "width": 1533,
+    "height": 661,
+    "avif": "/legacy-assets/optimised/hero-communal-768.avif 768w, /legacy-assets/optimised/hero-communal-1280.avif 1280w, /legacy-assets/optimised/hero-communal-1533.avif 1533w",
+    "webp": "/legacy-assets/optimised/hero-communal-768.webp 768w, /legacy-assets/optimised/hero-communal-1280.webp 1280w, /legacy-assets/optimised/hero-communal-1533.webp 1533w",
+    "src": "/legacy-assets/optimised/hero-communal-1533.webp",
+    "mobile": {
+      "width": 992,
+      "height": 661,
+      "avif": "/legacy-assets/optimised/hero-communal-m-480.avif 480w, /legacy-assets/optimised/hero-communal-m-750.avif 750w, /legacy-assets/optimised/hero-communal-m-992.avif 992w",
+      "webp": "/legacy-assets/optimised/hero-communal-m-480.webp 480w, /legacy-assets/optimised/hero-communal-m-750.webp 750w, /legacy-assets/optimised/hero-communal-m-992.webp 992w",
+      "src": "/legacy-assets/optimised/hero-communal-m-992.webp"
+    }
+  },
+  "hero-bespoke": {
+    "width": 2560,
+    "height": 1382,
+    "avif": "/legacy-assets/optimised/hero-bespoke-1280.avif 1280w, /legacy-assets/optimised/hero-bespoke-1920.avif 1920w, /legacy-assets/optimised/hero-bespoke-2560.avif 2560w",
+    "webp": "/legacy-assets/optimised/hero-bespoke-1280.webp 1280w, /legacy-assets/optimised/hero-bespoke-1920.webp 1920w, /legacy-assets/optimised/hero-bespoke-2560.webp 2560w",
+    "src": "/legacy-assets/optimised/hero-bespoke-2560.webp",
+    "mobile": {
+      "width": 1080,
+      "height": 720,
+      "avif": "/legacy-assets/optimised/hero-bespoke-m-480.avif 480w, /legacy-assets/optimised/hero-bespoke-m-750.avif 750w, /legacy-assets/optimised/hero-bespoke-m-1080.avif 1080w",
+      "webp": "/legacy-assets/optimised/hero-bespoke-m-480.webp 480w, /legacy-assets/optimised/hero-bespoke-m-750.webp 750w, /legacy-assets/optimised/hero-bespoke-m-1080.webp 1080w",
+      "src": "/legacy-assets/optimised/hero-bespoke-m-1080.webp"
+    }
+  },
+  "high-lock-detail": {
+    "width": 754,
+    "height": 840,
+    "avif": "/legacy-assets/optimised/high-lock-detail-400.avif 400w, /legacy-assets/optimised/high-lock-detail-600.avif 600w, /legacy-assets/optimised/high-lock-detail-754.avif 754w",
+    "webp": "/legacy-assets/optimised/high-lock-detail-400.webp 400w, /legacy-assets/optimised/high-lock-detail-600.webp 600w, /legacy-assets/optimised/high-lock-detail-754.webp 754w",
+    "src": "/legacy-assets/optimised/high-lock-detail-754.webp"
+  },
+  "high-decorating": {
+    "width": 749,
+    "height": 1079,
+    "avif": "/legacy-assets/optimised/high-decorating-400.avif 400w, /legacy-assets/optimised/high-decorating-600.avif 600w, /legacy-assets/optimised/high-decorating-749.avif 749w",
+    "webp": "/legacy-assets/optimised/high-decorating-400.webp 400w, /legacy-assets/optimised/high-decorating-600.webp 600w, /legacy-assets/optimised/high-decorating-749.webp 749w",
+    "src": "/legacy-assets/optimised/high-decorating-749.webp"
+  },
+  "high-interior": {
+    "width": 757,
+    "height": 540,
+    "avif": "/legacy-assets/optimised/high-interior-400.avif 400w, /legacy-assets/optimised/high-interior-600.avif 600w, /legacy-assets/optimised/high-interior-757.avif 757w",
+    "webp": "/legacy-assets/optimised/high-interior-400.webp 400w, /legacy-assets/optimised/high-interior-600.webp 600w, /legacy-assets/optimised/high-interior-757.webp 757w",
+    "src": "/legacy-assets/optimised/high-interior-757.webp"
+  },
+  "high-bolts": {
+    "width": 1170,
+    "height": 592,
+    "avif": "/legacy-assets/optimised/high-bolts-600.avif 600w, /legacy-assets/optimised/high-bolts-900.avif 900w, /legacy-assets/optimised/high-bolts-1170.avif 1170w",
+    "webp": "/legacy-assets/optimised/high-bolts-600.webp 600w, /legacy-assets/optimised/high-bolts-900.webp 900w, /legacy-assets/optimised/high-bolts-1170.webp 1170w",
+    "src": "/legacy-assets/optimised/high-bolts-1170.webp"
+  },
+  "visit-lock": {
+    "width": 760,
+    "height": 548,
+    "avif": "/legacy-assets/optimised/visit-lock-400.avif 400w, /legacy-assets/optimised/visit-lock-760.avif 760w",
+    "webp": "/legacy-assets/optimised/visit-lock-400.webp 400w, /legacy-assets/optimised/visit-lock-760.webp 760w",
+    "src": "/legacy-assets/optimised/visit-lock-760.webp"
+  },
+  "visit-showroom": {
+    "width": 772,
+    "height": 548,
+    "avif": "/legacy-assets/optimised/visit-showroom-400.avif 400w, /legacy-assets/optimised/visit-showroom-772.avif 772w",
+    "webp": "/legacy-assets/optimised/visit-showroom-400.webp 400w, /legacy-assets/optimised/visit-showroom-772.webp 772w",
+    "src": "/legacy-assets/optimised/visit-showroom-772.webp"
+  },
+  "communal-safety": {
+    "width": 723,
+    "height": 930,
+    "avif": "/legacy-assets/optimised/communal-safety-400.avif 400w, /legacy-assets/optimised/communal-safety-600.avif 600w, /legacy-assets/optimised/communal-safety-723.avif 723w",
+    "webp": "/legacy-assets/optimised/communal-safety-400.webp 400w, /legacy-assets/optimised/communal-safety-600.webp 600w, /legacy-assets/optimised/communal-safety-723.webp 723w",
+    "src": "/legacy-assets/optimised/communal-safety-723.webp"
+  },
+  "communal-pair": {
+    "width": 1534,
+    "height": 591,
+    "avif": "/legacy-assets/optimised/communal-pair-640.avif 640w, /legacy-assets/optimised/communal-pair-1024.avif 1024w, /legacy-assets/optimised/communal-pair-1534.avif 1534w",
+    "webp": "/legacy-assets/optimised/communal-pair-640.webp 640w, /legacy-assets/optimised/communal-pair-1024.webp 1024w, /legacy-assets/optimised/communal-pair-1534.webp 1534w",
+    "src": "/legacy-assets/optimised/communal-pair-1534.webp"
+  },
+  "arched-white": {
+    "width": 1040,
+    "height": 1387,
+    "avif": "/legacy-assets/optimised/arched-white-400.avif 400w, /legacy-assets/optimised/arched-white-600.avif 600w, /legacy-assets/optimised/arched-white-800.avif 800w, /legacy-assets/optimised/arched-white-1040.avif 1040w",
+    "webp": "/legacy-assets/optimised/arched-white-400.webp 400w, /legacy-assets/optimised/arched-white-600.webp 600w, /legacy-assets/optimised/arched-white-800.webp 800w, /legacy-assets/optimised/arched-white-1040.webp 1040w",
+    "src": "/legacy-assets/optimised/arched-white-1040.webp"
+  },
+  "arched-black": {
+    "width": 1200,
+    "height": 1600,
+    "avif": "/legacy-assets/optimised/arched-black-400.avif 400w, /legacy-assets/optimised/arched-black-600.avif 600w, /legacy-assets/optimised/arched-black-800.avif 800w, /legacy-assets/optimised/arched-black-1200.avif 1200w",
+    "webp": "/legacy-assets/optimised/arched-black-400.webp 400w, /legacy-assets/optimised/arched-black-600.webp 600w, /legacy-assets/optimised/arched-black-800.webp 800w, /legacy-assets/optimised/arched-black-1200.webp 1200w",
+    "src": "/legacy-assets/optimised/arched-black-1200.webp"
+  },
+  "arched-fanlight": {
+    "width": 800,
+    "height": 1067,
+    "avif": "/legacy-assets/optimised/arched-fanlight-400.avif 400w, /legacy-assets/optimised/arched-fanlight-600.avif 600w, /legacy-assets/optimised/arched-fanlight-800.avif 800w",
+    "webp": "/legacy-assets/optimised/arched-fanlight-400.webp 400w, /legacy-assets/optimised/arched-fanlight-600.webp 600w, /legacy-assets/optimised/arched-fanlight-800.webp 800w",
+    "src": "/legacy-assets/optimised/arched-fanlight-800.webp"
+  },
+  "communal-custom": {
+    "width": 580,
+    "height": 580,
+    "avif": "/legacy-assets/optimised/communal-custom-400.avif 400w, /legacy-assets/optimised/communal-custom-580.avif 580w",
+    "webp": "/legacy-assets/optimised/communal-custom-400.webp 400w, /legacy-assets/optimised/communal-custom-580.webp 580w",
+    "src": "/legacy-assets/optimised/communal-custom-580.webp"
+  },
+  "communal-swing": {
+    "width": 580,
+    "height": 580,
+    "avif": "/legacy-assets/optimised/communal-swing-400.avif 400w, /legacy-assets/optimised/communal-swing-580.avif 580w",
+    "webp": "/legacy-assets/optimised/communal-swing-400.webp 400w, /legacy-assets/optimised/communal-swing-580.webp 580w",
+    "src": "/legacy-assets/optimised/communal-swing-580.webp"
+  },
+  "communal-sliding": {
+    "width": 580,
+    "height": 580,
+    "avif": "/legacy-assets/optimised/communal-sliding-400.avif 400w, /legacy-assets/optimised/communal-sliding-580.avif 580w",
+    "webp": "/legacy-assets/optimised/communal-sliding-400.webp 400w, /legacy-assets/optimised/communal-sliding-580.webp 580w",
+    "src": "/legacy-assets/optimised/communal-sliding-580.webp"
+  },
+  "communal-storage": {
+    "width": 580,
+    "height": 580,
+    "avif": "/legacy-assets/optimised/communal-storage-400.avif 400w, /legacy-assets/optimised/communal-storage-580.avif 580w",
+    "webp": "/legacy-assets/optimised/communal-storage-400.webp 400w, /legacy-assets/optimised/communal-storage-580.webp 580w",
+    "src": "/legacy-assets/optimised/communal-storage-580.webp"
+  },
+  "communal-interiors": {
+    "width": 1522,
+    "height": 591,
+    "avif": "/legacy-assets/optimised/communal-interiors-640.avif 640w, /legacy-assets/optimised/communal-interiors-1024.avif 1024w, /legacy-assets/optimised/communal-interiors-1522.avif 1522w",
+    "webp": "/legacy-assets/optimised/communal-interiors-640.webp 640w, /legacy-assets/optimised/communal-interiors-1024.webp 1024w, /legacy-assets/optimised/communal-interiors-1522.webp 1522w",
+    "src": "/legacy-assets/optimised/communal-interiors-1522.webp"
+  },
+  "communal-entrance-band": {
+    "width": 1533,
+    "height": 661,
+    "avif": "/legacy-assets/optimised/communal-entrance-band-640.avif 640w, /legacy-assets/optimised/communal-entrance-band-1024.avif 1024w, /legacy-assets/optimised/communal-entrance-band-1533.avif 1533w",
+    "webp": "/legacy-assets/optimised/communal-entrance-band-640.webp 640w, /legacy-assets/optimised/communal-entrance-band-1024.webp 1024w, /legacy-assets/optimised/communal-entrance-band-1533.webp 1533w",
+    "src": "/legacy-assets/optimised/communal-entrance-band-1533.webp"
+  },
+  "bespoke-bevelled": {
+    "width": 800,
+    "height": 1067,
+    "avif": "/legacy-assets/optimised/bespoke-bevelled-400.avif 400w, /legacy-assets/optimised/bespoke-bevelled-600.avif 600w, /legacy-assets/optimised/bespoke-bevelled-800.avif 800w",
+    "webp": "/legacy-assets/optimised/bespoke-bevelled-400.webp 400w, /legacy-assets/optimised/bespoke-bevelled-600.webp 600w, /legacy-assets/optimised/bespoke-bevelled-800.webp 800w",
+    "src": "/legacy-assets/optimised/bespoke-bevelled-800.webp"
+  },
+  "bespoke-glazed": {
+    "width": 800,
+    "height": 1067,
+    "avif": "/legacy-assets/optimised/bespoke-glazed-400.avif 400w, /legacy-assets/optimised/bespoke-glazed-600.avif 600w, /legacy-assets/optimised/bespoke-glazed-800.avif 800w",
+    "webp": "/legacy-assets/optimised/bespoke-glazed-400.webp 400w, /legacy-assets/optimised/bespoke-glazed-600.webp 600w, /legacy-assets/optimised/bespoke-glazed-800.webp 800w",
+    "src": "/legacy-assets/optimised/bespoke-glazed-800.webp"
+  }
+}

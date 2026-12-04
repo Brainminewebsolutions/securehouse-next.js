@@ -1,0 +1,70 @@
+# =====================================================================
+#  Secure House - Apache / LiteSpeed rules (Hostinger)
+# ---------------------------------------------------------------------
+#  Vercel and Netlify ignore this file. On those hosts the same redirects
+#  come from next.config.ts `redirects()`, which both platforms apply
+#  natively. Keep the two lists in sync when you add a redirect.
+#
+#  "#..." URLs such as /thank-you/#mobile-menu-trigger, /thank-you/# and
+#  /thank-you/#products-panel-trigger CANNOT be redirected here (or on
+#  Vercel/Netlify). Browsers never send the #fragment to the server, so the
+#  server only ever sees /thank-you/. Those fragments are removed in the
+#  browser by components/HashCleanup.tsx instead.
+# =====================================================================
+
+Options -Indexes
+DirectoryIndex index.html index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # --- Force HTTPS -----------------------------------------------------
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # --- Force non-www ---------------------------------------------------
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+
+  # --- 301 redirects (mirror of next.config.ts redirects()) ------------
+  # Format for new redirects:
+  #   # NEW: old-path -> new-path
+  #   RewriteRule ^old-path/?$ https://secure-house.co.uk/new-path/ [R=301,L]
+
+  # NEW: doors/victorian-front-doors -> door-styles/victorian-doors
+  RewriteRule ^doors/victorian-front-doors/?$ https://secure-house.co.uk/door-styles/victorian-doors/ [R=301,L]
+
+  # NEW: doors/arch-doors -> doors/arched-doors
+  RewriteRule ^doors/arch-doors/?$ https://secure-house.co.uk/doors/arched-doors/ [R=301,L]
+
+  # NEW: doors__trashed/bespoke-doors -> doors/bespoke-doors
+  RewriteRule ^doors__trashed/bespoke-doors/?$ https://secure-house.co.uk/doors/bespoke-doors/ [R=301,L]
+
+  # NEW: inspiration/<slug> -> blog/<slug> (inspiration merged into the blog)
+  RewriteRule ^inspiration/?$ https://secure-house.co.uk/blog/ [R=301,L]
+  RewriteRule ^inspiration/([^/]+)/?$ https://secure-house.co.uk/blog/$1/ [R=301,L]
+
+  # --- Trailing slash (next.config.ts trailingSlash: true) -------------
+  # Adds "/" to page URLs only - real files (.css, .js, .webp...) and
+  # /api/ routes are left alone.
+  RewriteCond %{REQUEST_URI} !^/api/
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]{1,5}$
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^ %{REQUEST_URI}/ [L,R=301]
+</IfModule>
+
+# --- Security headers (same values as next.config.ts headers()) --------
+<IfModule mod_headers.c>
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+# --- Block access to dotfiles and env files ------------------------------
+<FilesMatch "^\.(htaccess|htpasswd|env.*|git.*)$">
+  Require all denied
+</FilesMatch>

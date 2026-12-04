@@ -1,0 +1,70 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# migration scratch/backup work - moved out of the project, don't let it
+# come back tracked if it's ever recreated locally
+/scratch/
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+.vercel
+/ux-audit-*/
+
+# internal migration notes - kept locally only, stripped from git history
+# on 2026-09-17 (never push this back)
+/migration-log/
+
+# internal process material (one-off migration/scraping scripts, content
+# handoff docs, chat exports) - not read by the build, kept locally only so
+# the client-facing repo stays clean. Untracked on 2026-09-26.
+/scripts/
+/sh docs/
+/sh new docs and data/
+/new changes/
+/Secure House Old Product page Data.docx
+/Screenshot 2026-09-18 201247.png
+/all url.txt
+/chat.txt
+
+# Lead mailer secrets (Gmail app password) - deploy by hand, never commit.
+/php-mailer/config.php
+# Upstream PHPMailer download - the files actually used are in php-mailer/PHPMailer/.
+/PHPMailer-7.1.1/

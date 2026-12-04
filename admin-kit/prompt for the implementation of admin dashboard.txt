@@ -1,0 +1,7 @@
+i want to inetgrate this admin
+  with the website all blogs and all should be perfectly work when i add blog through the     
+  admin dashboard and make the admin dashboard theme same as the winsquard also use the       
+  winsqaure logo in bothe login and the dashboard page perfectly this are my databse details
+  connect this database - MySQL Database- u983757123_winsquare1 , MySQL User-
+  u983757123_winsquare1 , passwoard- Winsquare@007 and also give me sql queery i will run it
+  and it should setup the databse in phpmyadmin perfectly

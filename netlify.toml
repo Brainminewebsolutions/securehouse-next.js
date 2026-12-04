@@ -1,0 +1,6 @@
+[build.environment]
+  # Turbopack's build cache records env values read by server code (e.g.
+  # LEADS_SHEET_SECRET in lib/enquiry-mail/sheet.ts). The cache is never
+  # served to visitors, so skip it in the secrets scan; everything that is
+  # actually deployed is still scanned.
+  SECRETS_SCAN_OMIT_PATHS = ".netlify/.next/cache/**"

@@ -1,0 +1,122 @@
+.slider {
+  position: relative;
+  width: 100%;
+  height: 735px;
+  overflow: hidden;
+  background: #25272a;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slideActive {
+  opacity: 1;
+  visibility: visible;
+  z-index: 1;
+}
+
+.media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(33, 35, 38, 0.57) 0%, rgba(33, 35, 38, 0.32) 100%);
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 0 24px;
+  max-width: 900px;
+}
+
+.heading {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 500;
+  font-size: 60px;
+  line-height: 1.33;
+  color: #ffffff;
+  margin: 0 0 32px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.button {
+  display: inline-block;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  color: #1c1e36;
+  background: #ffffff;
+  padding: 16px 36px;
+  text-decoration: none;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.button:hover {
+  background: #9d958e;
+  color: #ffffff;
+}
+
+.dots {
+  position: absolute;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  gap: 0;
+}
+
+.dot {
+  /* 12px visible dot, padded out for an easier tap target via padding +
+     background-clip so the enlarged hit area doesn't change the look
+     (was 16px/44px total for strict WCAG 2.5.5, trimmed to 9px/30px -
+     still comfortably tappable - so the 3 dots sit closer together).
+     Avada's own compiled CSS forces `* { box-sizing: border-box }`
+     sitewide, so `width` here has to be the TOTAL box, not just the
+     12px content area - box-sizing: content-box overrides that reset
+     locally so the padding math (30px box - 9px padding each side =
+     12px visible content) still works exactly as written above. Without
+     either fix, border-box makes the padding not fit inside a 12px box
+     at all, collapsing the visible content-box to 0 - the dots were
+     still real, clickable buttons (hit-testable), just invisible. */
+  box-sizing: content-box;
+  width: 12px;
+  height: 12px;
+  padding: 9px;
+  background-clip: content-box;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+}
+
+.dotActive {
+  background-color: #ffffff;
+}
+
+@media (max-width: 782px) {
+  .slider {
+    height: 100vh;
+    height: 100dvh;
+  }
+  .heading {
+    font-size: 34px;
+  }
+}
