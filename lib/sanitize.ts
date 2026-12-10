@@ -1,6 +1,15 @@
 import "server-only";
 import sanitizeHtml from "sanitize-html";
 
+function isInternalHref(href = "") {
+  try {
+    const url = new URL(href, "https://secure-house.co.uk/");
+    return /^(www\.)?secure-house\.co\.uk$/.test(url.hostname);
+  } catch {
+    return false;
+  }
+}
+
 // Allow-list for post bodies. Matches what the admin editor can produce
 // (and what BlogPostTemplate.module.css styles) - anything else, notably
 // <script>, <iframe>, on* handlers and javascript: URLs, is stripped.
@@ -37,6 +46,13 @@ const OPTIONS: sanitizeHtml.IOptions = {
         attribs.rel = "noopener noreferrer";
       } else {
         delete attribs.target;
+      }
+      // Links to our own pages must pass ranking signals, so drop the
+      // "nofollow" the editor adds by default. External links are untouched.
+      if (attribs.rel && isInternalHref(attribs.href)) {
+        const rel = attribs.rel.split(/\s+/).filter((t) => t && t.toLowerCase() !== "nofollow");
+        if (rel.length) attribs.rel = rel.join(" ");
+        else delete attribs.rel;
       }
       return { tagName, attribs };
     },

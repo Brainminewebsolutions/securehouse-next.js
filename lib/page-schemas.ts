@@ -3,6 +3,7 @@
 
 import { FIRE_DOOR_FAQS } from "./fire-resistant-doors-faq";
 import { doorPageSchema } from "./door-page-schema";
+import { PRODUCT_SCHEMAS } from "./product-schemas";
 import { faqSchemaNode, GARAGE_DOORS_FAQS, SECTIONAL_FAQS, SIDE_HINGED_FAQS, ARCHED_DOORS_FAQS, BESPOKE_DOORS_FAQS, HIGH_SECURITY_FAQS, COMMUNAL_FAQS, GEORGIAN_FAQS, FRENCH_FAQS, SECURITY_SHUTTERS_FAQS, VICTORIAN_FAQS } from "./seo-faqs";
 
 export const PAGE_SCHEMAS: Record<string, Record<string, any>> = {
@@ -1562,69 +1563,32 @@ export const PAGE_SCHEMAS: Record<string, Record<string, any>> = {
       {
         "@type": "AboutPage",
         "@id": "https://secure-house.co.uk/about-us/#webpage",
-        "name": "About Secure House",
         "url": "https://secure-house.co.uk/about-us/",
-        "description": "Learn about Secure House Ltd (Company No. 09440776), a UK specialist providing 360-degree design, manufacture, and installation of bespoke high-security architectural solutions for residential and commercial properties.",
+        "name": "About Secure House",
         "isPartOf": {
-          "@type": "WebSite",
-          "@id": "https://secure-house.co.uk/#website",
-          "name": "Secure House",
-          "url": "https://secure-house.co.uk/"
+          "@id": "https://secure-house.co.uk/#website"
         },
-        "mainEntity": {
-          "@type": "Organization",
-          "@id": "https://secure-house.co.uk/#organization",
-          "name": "Secure House Ltd",
-          "legalName": "Secure House Ltd",
-          "url": "https://secure-house.co.uk/",
-          "telephone": "+44 20 7859 4207",
-          "email": "info@secure-house.co.uk",
-          "description": "UK specialist provider offering a 360-degree design, manufacture, and installation service for bespoke high-security doors, windows, grilles, shutters, and garage doors. Focusing on physical structural integrity with luxury aesthetics for homeowners, self-builders, architects, and property developers.",
-          "address": [
-            {
-              "@type": "PostalAddress",
-              "name": "Head Office & Showroom",
-              "streetAddress": "Unit 20, Progress Park, Ribocon Way",
-              "addressLocality": "Luton",
-              "postalCode": "LU4 9UR",
-              "addressCountry": "GB"
-            },
-            {
-              "@type": "PostalAddress",
-              "name": "London Meeting Office",
-              "streetAddress": "3rd Floor, 207 Regent St, Mayfair",
-              "addressLocality": "London",
-              "postalCode": "W1B 4ND",
-              "addressCountry": "GB"
-            }
-          ],
-          "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday"
-            ],
-            "opens": "08:00",
-            "closes": "18:00"
-          },
-          "areaServed": {
-            "@type": "Country",
-            "name": "United Kingdom"
-          },
-          "knowsAbout": [
-            "High Security Doors",
-            "Security Windows",
-            "Security Grilles",
-            "Security Shutters",
-            "Garage Doors",
-            "Panic Room Doors",
-            "Bullet-Proof Doors",
-            "Fire-Rated Doors"
-          ]
+        "about": {
+          "@id": "https://secure-house.co.uk/#organization"
         }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://secure-house.co.uk/#organization",
+        "name": "Secure House Ltd.",
+        "url": "https://secure-house.co.uk/",
+        "description": "Secure House Ltd. provides bespoke security doors, windows, garage doors and shutters for residential, commercial and industrial properties.",
+        "telephone": "+44 20 7859 4207",
+        "email": "info@secure-house.co.uk",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Unit 20, Progress Park, Ribocon Way",
+          "addressLocality": "Luton",
+          "addressRegion": "England",
+          "postalCode": "LU4 9UR",
+          "addressCountry": "GB"
+        },
+        "vatID": "GB215127444"
       }
     ]
   },
@@ -1746,76 +1710,35 @@ export const PAGE_SCHEMAS: Record<string, Record<string, any>> = {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "BreadcrumbList",
-        "@id": "https://secure-house.co.uk/contact-us/#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Contact Us",
-            "item": "https://secure-house.co.uk/contact-us/"
-          }
-        ]
-      },
-      {
         "@type": "ContactPage",
         "@id": "https://secure-house.co.uk/contact-us/#webpage",
-        "name": "Contact Secure House",
         "url": "https://secure-house.co.uk/contact-us/",
-        "description": "Get in touch with Secure House for security door, window, grille, and shutter enquiries. Request a consultation, quote, or site survey for your residential or commercial property.",
-        "isPartOf": {
-          "@type": "WebSite",
-          "@id": "https://secure-house.co.uk/#website",
-          "name": "Secure House",
-          "url": "https://secure-house.co.uk/"
-        },
+        "name": "Contact Secure House",
         "mainEntity": {
-          "@type": "Organization",
-          "@id": "https://secure-house.co.uk/#organization",
-          "name": "Secure House Ltd",
-          "url": "https://secure-house.co.uk/",
+          "@id": "https://secure-house.co.uk/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://secure-house.co.uk/#organization",
+        "name": "Secure House Ltd.",
+        "url": "https://secure-house.co.uk/",
+        "telephone": "+44 20 7859 4207",
+        "email": "info@secure-house.co.uk",
+        "vatID": "GB215127444",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Unit 20, Progress Park, Ribocon Way",
+          "addressLocality": "Luton",
+          "addressRegion": "England",
+          "postalCode": "LU4 9UR",
+          "addressCountry": "GB"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
           "telephone": "+44 20 7859 4207",
           "email": "info@secure-house.co.uk",
-          "contactPoint": [
-            {
-              "@type": "ContactPoint",
-              "telephone": "+44 20 7859 4207",
-              "email": "info@secure-house.co.uk",
-              "contactType": "customer service",
-              "areaServed": "GB",
-              "availableLanguage": "English"
-            }
-          ],
-          "address": [
-            {
-              "@type": "PostalAddress",
-              "name": "Head Office & Showroom",
-              "streetAddress": "Unit 20, Progress Park, Ribocon Way",
-              "addressLocality": "Luton",
-              "postalCode": "LU4 9UR",
-              "addressCountry": "GB"
-            },
-            {
-              "@type": "PostalAddress",
-              "name": "London Meeting Office",
-              "streetAddress": "3rd Floor, 207 Regent St, Mayfair",
-              "addressLocality": "London",
-              "postalCode": "W1B 4ND",
-              "addressCountry": "GB"
-            }
-          ],
-          "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday"
-            ],
-            "opens": "08:00",
-            "closes": "18:00"
-          }
+          "contactType": "customer service"
         }
       }
     ]
@@ -2002,7 +1925,9 @@ export const PAGE_SCHEMAS: Record<string, Record<string, any>> = {
 };
 
 export function getPageSchema(path: string): Record<string, any> | undefined {
-  const normalized = path.endsWith("/") ? path : `${path}/`;
-  const withoutTrailing = path.replace(/\/$/, "");
-  return PAGE_SCHEMAS[normalized] || PAGE_SCHEMAS[withoutTrailing] || PAGE_SCHEMAS[path];
+  const key = path.endsWith("/") ? path : `${path}/`;
+  const schema = PAGE_SCHEMAS[key];
+  const product = PRODUCT_SCHEMAS[key];
+  if (!schema || !product) return schema;
+  return { ...schema, "@graph": [...schema["@graph"], product] };
 }

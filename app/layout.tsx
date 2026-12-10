@@ -16,11 +16,14 @@ import GetAQuote from "../components/GetAQuote";
 import SiteOnly from "../components/SiteOnly";
 import ThirdPartyScripts from "../components/ThirdPartyScripts";
 import { DEFAULT_OG_IMAGE } from "../lib/seo";
+import { minCss } from "../lib/min-css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://secure-house.co.uk"),
   title: "Secure House",
   description: "Bespoke Security Doors",
+  // Site-wide default; a page that declares its own `robots` overrides it.
+  robots: { index: true, follow: true },
   openGraph: {
     siteName: "Secure House",
     type: "website",
@@ -103,7 +106,7 @@ export default function RootLayout({
 
         <style
           dangerouslySetInnerHTML={{
-            __html: `
+            __html: minCss(`
           /* Without this, mobile WebKit/Blink auto-inflates text size on
              narrow viewports (its own readability heuristic, layered on top
              of any font-size we set) - e.g. a 34px mobile heading rule was
@@ -709,7 +712,7 @@ export default function RootLayout({
               padding-bottom: 48px !important;
             }
           }
-        `,
+        `),
           }}
         />
       </head>

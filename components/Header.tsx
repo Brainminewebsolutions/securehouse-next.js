@@ -2,6 +2,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { usePathname } from 'next/navigation';
+import { minCss } from '../lib/min-css';
 
 export default function Header() {
 	const [menuOpen, setMenuOpen] = useState(false);
@@ -167,7 +168,7 @@ export default function Header() {
 	return (
 		<>
 			<style dangerouslySetInnerHTML={{
-				__html: `
+				__html: minCss(`
 
         
         /* Full-screen overlay panel - targets only the Mobile menu nav.
@@ -377,7 +378,7 @@ export default function Header() {
                 transition: none;
             }
         }
-      ` }} />
+      `) }} />
 
 			{/* Close (X) button for the full-screen menu panel. Fixed at
 			    top-right rather than top-left: at top:30/left:30 it used to

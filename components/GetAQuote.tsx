@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { rememberAttribution, submitEnquiry } from "@/lib/enquiry";
+import { minCss } from "@/lib/min-css";
 
 // Live site (secure-house.co.uk) has a persistent "Get a Quote" vertical tab
 // fixed to the right edge on every page, opening a slide-in panel with a
@@ -193,7 +194,7 @@ export default function GetAQuote() {
 
       <style
         dangerouslySetInnerHTML={{
-          __html: `
+          __html: minCss(`
             .get-a-quote-tab {
               position: fixed;
               top: 50%;
@@ -377,7 +378,7 @@ export default function GetAQuote() {
                 padding: 40px 24px;
               }
             }
-          `,
+          `),
         }}
       />
     </>

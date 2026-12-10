@@ -32,7 +32,7 @@ export default function Footer() {
 								<div className="fusion-title title fusion-title-23 fusion-sep-none fusion-title-text fusion-title-size-paragraph" style={{ "--awb-text-color": "var(--awb-color1)", "--awb-font-size": "16px" } as any}>
 									<p className="fusion-title-heading title-heading-left title-heading-tag fusion-responsive-typography-calculated" style={{ "margin": "0", "textTransform": "none", "fontSize": "1em", "--fontSize": "16", "--minFontSize": "16", "lineHeight": "1.3" } as any}>
 										Phone:
-										<a href="tel:02078594207" rel="nofollow">
+										<a href="tel:02078594207">
 											02078594207
 										</a>
 									</p>

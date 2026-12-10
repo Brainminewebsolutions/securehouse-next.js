@@ -18,12 +18,17 @@ export function pageHref(page: number) {
 export function blogMetadata(page: number): Metadata {
   const url = `https://secure-house.co.uk${pageHref(page)}`;
   const title = page > 1 ? `${TITLE} - Page ${page}` : TITLE;
+  // Each page of the listing needs its own meta description.
+  const description =
+    page > 1
+      ? `Page ${page} of the Secure House blog: more advice on security doors, windows, shutters and protecting your property.`
+      : DESCRIPTION;
   return {
     title,
-    description: DESCRIPTION,
+    description,
     alternates: { canonical: url },
-    openGraph: { title, description: DESCRIPTION, url, images: [DEFAULT_OG_IMAGE] },
-    twitter: { card: "summary_large_image", title, description: DESCRIPTION, images: [DEFAULT_OG_IMAGE.url] },
+    openGraph: { title, description, url, images: [DEFAULT_OG_IMAGE] },
+    twitter: { card: "summary_large_image", title, description, images: [DEFAULT_OG_IMAGE.url] },
   };
 }
 

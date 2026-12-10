@@ -25,7 +25,7 @@ export function buildPostMetadata(post: Post): Metadata {
     alternates: {
       canonical: post.canonical_url || url,
     },
-    robots: post.noindex ? { index: false, follow: true } : undefined,
+    robots: { index: !post.noindex, follow: true },
     openGraph: {
       title: ogTitle,
       description: ogDescription,
