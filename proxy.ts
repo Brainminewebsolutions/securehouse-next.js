@@ -1,7 +1,10 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
+import { isGonePath } from "./lib/gone";
 
-// Next 16 "proxy" (formerly middleware). Runs only on /admin. Two jobs:
+// Next 16 "proxy" (formerly middleware). Two jobs:
+//  A. Answer 410 Gone for the old WordPress/spam URLs (see lib/gone.ts).
+//  B. On /admin only, the session handling below. Two parts:
 //  1. Refresh the Supabase session cookie before rendering, so Server
 //     Components (which can't write cookies) always see a fresh token.
 //  2. Bounce logged-out visitors to the login page early.
@@ -15,7 +18,7 @@ const COOKIE_OPTIONS = {
   secure: process.env.NODE_ENV === "production",
 };
 
-export async function proxy(request: NextRequest) {
+async function adminProxy(request: NextRequest) {
   let response = NextResponse.next({ request });
 
   const url = process.env.SUPABASE_URL;
@@ -66,6 +69,31 @@ export async function proxy(request: NextRequest) {
   return response;
 }
 
+export async function proxy(request: NextRequest) {
+  const { pathname } = request.nextUrl;
+
+  if (pathname === "/admin" || pathname.startsWith("/admin/")) {
+    return adminProxy(request);
+  }
+
+  if (isGonePath(pathname)) {
+    return new NextResponse(
+      "<!doctype html><title>410 Gone</title><h1>410 Gone</h1><p>This page has been permanently removed. <a href=\"/\">Secure House home</a></p>",
+      {
+        status: 410,
+        headers: {
+          "Content-Type": "text/html; charset=utf-8",
+          "X-Robots-Tag": "noindex, nofollow",
+          "Cache-Control": "public, s-maxage=86400, max-age=3600",
+        },
+      },
+    );
+  }
+
+  return NextResponse.next();
+}
+
+// Everything except Next internals and the folders that only hold real files.
 export const config = {
-  matcher: ["/admin", "/admin/:path*"],
+  matcher: ["/((?!_next/|legacy-assets/|fonts/|pdfs/|downloads/|api/).*)"],
 };
