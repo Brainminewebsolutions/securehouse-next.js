@@ -25,6 +25,7 @@ const VALID_TOP_LEVEL = new Set([
   "products",
   "projects",
   "security-levels",
+  "site-map",
   "thank-you",
   "trade",
   "windows",

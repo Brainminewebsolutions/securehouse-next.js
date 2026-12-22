@@ -30,7 +30,7 @@ export default function Header() {
 	// visual consistency across pages users click between directly, in the
 	// same nav family, matters more than optimizing per-page for whatever a
 	// given hero photo looks like.
-	const LIGHT_PAGE_PREFIXES = ['/projects', '/doors', '/door-styles', '/garage-doors', '/grilles-shutters', '/windows', '/thank-you', '/about-us', '/blog/', '/inspiration/'];
+	const LIGHT_PAGE_PREFIXES = ['/projects', '/doors', '/door-styles', '/garage-doors', '/grilles-shutters', '/windows', '/thank-you', '/about-us', '/blog/', '/inspiration/', '/site-map'];
 	const isLightPage = LIGHT_PAGE_PREFIXES.some((p) => pathname?.startsWith(p));
 
 	// The full-screen PRODUCTS panel is rendered via a portal straight into

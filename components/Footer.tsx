@@ -179,6 +179,15 @@ export default function Footer() {
 												</span>
 											</a>
 										</li>
+										<li className="menu-item menu-item-type-post_type menu-item-object-page awb-menu__li awb-menu__main-li awb-menu__main-li_regular">
+											<span className="awb-menu__main-background-default awb-menu__main-background-default_fade"></span>
+											<span className="awb-menu__main-background-active awb-menu__main-background-active_fade"></span>
+											<a className="awb-menu__main-a awb-menu__main-a_regular" href="/site-map/">
+												<span className="menu-text">
+													Sitemap
+												</span>
+											</a>
+										</li>
 									</ul>
 								</nav>
 							</div>

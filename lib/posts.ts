@@ -109,6 +109,19 @@ export async function getPublishedSlugs(type: PostType) {
   return (data ?? []) as { slug: string; updated_at: string; noindex: boolean }[];
 }
 
+// Titles for the /site-map page, newest first ("noindex" posts left out).
+export async function getPublishedPostTitles(type: PostType) {
+  const { data, error } = await createPublicClient()
+    .from("posts")
+    .select("slug, title")
+    .eq("post_type", type)
+    .eq("status", "published")
+    .eq("noindex", false)
+    .order("published_at", { ascending: false });
+  if (error) throw new Error(`Failed to load ${type} titles: ${error.message}`);
+  return (data ?? []) as { slug: string; title: string }[];
+}
+
 // Where an old (renamed) slug now lives, if anywhere.
 export async function getRedirectTarget(type: PostType, oldSlug: string) {
   const supabase = createPublicClient();

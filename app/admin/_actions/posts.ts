@@ -195,6 +195,7 @@ function revalidatePostPaths(type: PostType, ...slugs: string[]) {
   revalidatePath("/blog");
   revalidatePath("/blog/page/[page]", "page");
   for (const slug of slugs) revalidatePath(postPath(type, slug));
+  revalidatePath("/site-map");
   revalidatePath("/sitemap.xml");
   revalidatePath("/pages-sitemap.xml");
   revalidatePath("/blogs-sitemap.xml");
