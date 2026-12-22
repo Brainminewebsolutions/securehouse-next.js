@@ -235,7 +235,7 @@ export default function SeoPanel({ post, set, onSlugEdited }: Props) {
               <input type="checkbox" checked={post.noindex} onChange={(e) => set("noindex", e.target.checked)} />
               Hide this post from search engines (noindex)
             </label>
-            <span className={styles.hint}>Also removes it from sitemap.xml. Leave unticked for normal posts.</span>
+            <span className={styles.hint}>Also removes it from the sitemap. Leave unticked for normal posts.</span>
           </div>
           <div className={styles.field}>
             <label className={styles.label} htmlFor="canonical">

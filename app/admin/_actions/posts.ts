@@ -196,7 +196,8 @@ function revalidatePostPaths(type: PostType, ...slugs: string[]) {
   revalidatePath("/blog/page/[page]", "page");
   for (const slug of slugs) revalidatePath(postPath(type, slug));
   revalidatePath("/sitemap.xml");
-  revalidatePath("/post-sitemap.xml");
+  revalidatePath("/pages-sitemap.xml");
+  revalidatePath("/blogs-sitemap.xml");
 }
 
 export async function savePost(raw: PostInput): Promise<SaveResult> {

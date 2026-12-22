@@ -169,6 +169,8 @@ const nextConfig: NextConfig = {
 
     return [
       ...legacyRedirects,
+      // The post sitemap was renamed.
+      { source: "/post-sitemap.xml", destination: "/blogs-sitemap.xml", permanent: true },
       {
         // Old scraped URL for this page - the real, good content actually
         // lives at /door-styles/victorian-doors (different slug/family,
