@@ -18,6 +18,10 @@ export type SitemapEntry = { url: string; lastModified?: string; images?: string
 // submitting a form, so it's no use to searchers.
 const EXCLUDED_ROUTES = new Set(["/thank-you"]);
 
+// Pages on other subdomains of the site. Google only accepts these if the
+// Search Console property covers the subdomain too (a Domain property does).
+const EXTERNAL_PAGES = ["https://gallery.secure-house.co.uk/"];
+
 export function newest(dates: (string | undefined)[]) {
   return dates.filter((d): d is string => !!d).sort().at(-1);
 }
@@ -61,7 +65,9 @@ export async function getPageEntries(): Promise<SitemapEntry[]> {
     lastModified: newestPost,
   }));
 
-  return [...pages, ...listingPages];
+  const external = EXTERNAL_PAGES.map((url) => ({ url }));
+
+  return [...pages, ...external, ...listingPages];
 }
 
 function escapeXml(value: string) {
