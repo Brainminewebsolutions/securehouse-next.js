@@ -13,25 +13,26 @@ import FurtherEnhanceEdwardianDoorBespokeIronmongery from "@/components/door-sty
 import CreatingPerfectEdwardianFrontDoor from "@/components/door-styles/edwardian-doors/CreatingPerfectEdwardianFrontDoor";
 import ReplicaEdwardianDoors from "@/components/door-styles/edwardian-doors/ReplicaEdwardianDoors";
 import EdwardianDoorGallery from "@/components/door-styles/edwardian-doors/EdwardianDoorGallery";
+import SeoContent from "@/components/door-styles/edwardian-doors/SeoContent";
 import { DEFAULT_OG_IMAGE } from "../../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "Edwardian Front Doors UK – Bespoke Designs & High Security",
+  title: "Edwardian Front Doors | Bespoke Edwardian Doors UK",
   description:
-    "Edwardian style front doors UK with bespoke designs, advanced security and premium finishes. Explore custom Edwardian doors with a free consultation.",
+    "Edwardian front doors made to measure in the UK. Bespoke Edwardian doors with strong security and premium finishes. Book a free consultation.",
   alternates: {
     canonical: "https://secure-house.co.uk/door-styles/edwardian-doors/",
   },
   openGraph: {
-    title: "Edwardian Front Doors UK – Bespoke Designs & High Security",
-    description: "Edwardian style front doors UK with bespoke designs, advanced security and premium finishes. Explore custom Edwardian doors with a free consultation.",
+    title: "Edwardian Front Doors | Bespoke Edwardian Doors UK",
+    description: "Edwardian front doors made to measure in the UK. Bespoke Edwardian doors with strong security and premium finishes. Book a free consultation.",
     url: "https://secure-house.co.uk/door-styles/edwardian-doors/",
     images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Edwardian Front Doors UK – Bespoke Designs & High Security",
-    description: "Edwardian style front doors UK with bespoke designs, advanced security and premium finishes. Explore custom Edwardian doors with a free consultation.",
+    title: "Edwardian Front Doors | Bespoke Edwardian Doors UK",
+    description: "Edwardian front doors made to measure in the UK. Bespoke Edwardian doors with strong security and premium finishes. Book a free consultation.",
     images: [DEFAULT_OG_IMAGE.url],
   },
 };
@@ -83,6 +84,7 @@ export default function Page() {
       <FurtherEnhanceEdwardianDoorBespokeIronmongery />
       <CreatingPerfectEdwardianFrontDoor />
       <ReplicaEdwardianDoors />
+      <SeoContent />
       <EdwardianDoorGallery />
                     <div
                       className="fusion-fullwidth fullwidth-box fusion-builder-row-15 fusion-flex-container has-pattern-background has-mask-background hundred-percent-fullwidth non-hundred-percent-height-scrolling"

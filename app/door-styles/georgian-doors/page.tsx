@@ -23,20 +23,20 @@ import { DEFAULT_OG_IMAGE } from "../../../lib/seo";
 export const metadata: Metadata = {
   title: "Georgian Style Front Doors | Bespoke Georgian Front Door",
   description:
-    "Georgian style front doors made to measure, with classic panel designs, high security and strong thermal efficiency. Request a quote.",
+    "Georgian front doors and Georgian style front door designs, made to measure with classic panels, high security and thermal efficiency. Request a quote.",
   alternates: {
     canonical: "https://secure-house.co.uk/door-styles/georgian-doors/",
   },
   openGraph: {
     title: "Georgian Style Front Doors | Bespoke Georgian Front Door",
-    description: "Georgian style front doors made to measure, with classic panel designs, high security and strong thermal efficiency. Request a quote.",
+    description: "Georgian front doors and Georgian style front door designs, made to measure with classic panels, high security and thermal efficiency. Request a quote.",
     url: "https://secure-house.co.uk/door-styles/georgian-doors/",
     images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: "Georgian Style Front Doors | Bespoke Georgian Front Door",
-    description: "Georgian style front doors made to measure, with classic panel designs, high security and strong thermal efficiency. Request a quote.",
+    description: "Georgian front doors and Georgian style front door designs, made to measure with classic panels, high security and thermal efficiency. Request a quote.",
     images: [DEFAULT_OG_IMAGE.url],
   },
 };

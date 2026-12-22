@@ -79,6 +79,27 @@ export default function SideHingedContent() {
         </P>
       </Section>
 
+      <Section>
+        <Head eyebrow="Construction" title="Steel Side Hinged Garage Doors: What to Check" />
+        <P>
+          Steel side hinged doors combine modern and traditional design. Ours are made to order from double skinned steel
+          sections filled with PU foam, which insulates better than a single skin door.
+        </P>
+        <Bullets
+          items={[
+            "Door leaf layout: a 50/50 split or a custom split, hung left or right",
+            "Pedestrian access: a narrower leaf can be enough for everyday use",
+            "Locking: ask about shoot bolts at the top and bottom of the fixed leaf",
+            "Door panels: choose a style and colour that suit the house",
+            "Moving parts: hinges and locks are simpler to maintain than tracks and springs",
+          ]}
+        />
+        <P>
+          Side hinged doors offer a different balance from roller doors, which save driveway space but open the full
+          width each time. For excellent security, choose a high quality frame, lock and fitting together.
+        </P>
+      </Section>
+
       <FaqAccordion id="side-hinged-faq" faqs={SIDE_HINGED_FAQS} />
       <Conclusion
         text="Side hinged garage doors combine a classic look, easy access and solid security. Secure House makes and fits side hinged garage doors to suit your property. Speak to our team for a free consultation."

@@ -27,7 +27,7 @@ export default function Row3() {
                                 className="fusion-title-heading title-heading-center fusion-responsive-typography-calculated"
                                 style={{ padding: '0 24px', fontFamily: 'var(--awb-typography1-font-family)', fontWeight: 'var(--awb-typography1-font-weight)', fontStyle: 'var(--awb-typography1-font-style)', margin: '0', letterSpacing: 'var( --awb-typography1-letter-spacing )', textTransform: 'var( --awb-typography1-text-transform )', fontSize: '1em', '--fontSize': '50', lineHeight: 'var(--awb-typography1-line-height)' } as unknown as React.CSSProperties}
                               >
-                                {`High Security Front Doors and Secure Front Doors`}
+                                {`High Security Doors and Secure Front Doors`}
                               </h1>
                             </div>
                             <div

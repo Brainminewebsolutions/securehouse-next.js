@@ -28,7 +28,7 @@ export default function Row3() {
                                 className="fusion-title-heading title-heading-center fusion-responsive-typography-calculated"
                                 style={{ fontFamily: 'var(--awb-typography1-font-family)', fontWeight: 'var(--awb-typography1-font-weight)', fontStyle: 'var(--awb-typography1-font-style)', margin: '0', letterSpacing: 'var( --awb-typography1-letter-spacing )', textTransform: 'var( --awb-typography1-text-transform )', fontSize: '1em', '--fontSize': '50', lineHeight: 'var(--awb-typography1-line-height)' } as React.CSSProperties}
                               >
-                                {` High-Security Safe Room and Panic Room Doors `}
+                                {` High-Security Safe Room, Panic Room and Vault Door Solutions `}
                               </h1>
                             </div>
                             <div

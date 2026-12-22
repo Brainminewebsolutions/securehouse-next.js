@@ -27,7 +27,7 @@ export default function Row3() {
                                 className="fusion-title-heading title-heading-center fusion-responsive-typography-calculated"
                                 style={{ padding: '0 40px', fontFamily: 'var(--awb-typography1-font-family)', fontWeight: 'var(--awb-typography1-font-weight)', fontStyle: 'var(--awb-typography1-font-style)', margin: '0', letterSpacing: 'var( --awb-typography1-letter-spacing )', textTransform: 'var( --awb-typography1-text-transform )', fontSize: '1em', '--fontSize': '50', lineHeight: 'var(--awb-typography1-line-height)' } as unknown as React.CSSProperties}
                               >
-                                {` Victorian Front Doors and Victorian Style Front Doors `}
+                                {` Victorian Front Doors and Victorian Style Doors, Made to Measure `}
                               </h1>
                             </div>
                             <div

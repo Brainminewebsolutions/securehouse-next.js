@@ -20,22 +20,22 @@ import { Conclusion } from "@/components/seo-content/SeoBlocks";
 import { DEFAULT_OG_IMAGE } from "../../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "Victorian Style Front Doors | Victorian External Doors",
+  title: "Victorian Front Doors & Victorian Style Doors",
   description:
-    "Victorian style doors made to measure for period homes. Choose decorative glass, traditional panels and strong locking mechanisms. Get a quote.",
+    "Victorian front doors made to measure for period homes. Victorian doors with decorative glass, traditional panels and strong locks. Get a quote.",
   alternates: {
     canonical: "https://secure-house.co.uk/door-styles/victorian-doors/",
   },
   openGraph: {
-    title: "Victorian Style Front Doors | Victorian External Doors",
-    description: "Victorian style doors made to measure for period homes. Choose decorative glass, traditional panels and strong locking mechanisms. Get a quote.",
+    title: "Victorian Front Doors & Victorian Style Doors",
+    description: "Victorian front doors made to measure for period homes. Victorian doors with decorative glass, traditional panels and strong locks. Get a quote.",
     url: "https://secure-house.co.uk/door-styles/victorian-doors/",
     images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Victorian Style Front Doors | Victorian External Doors",
-    description: "Victorian style doors made to measure for period homes. Choose decorative glass, traditional panels and strong locking mechanisms. Get a quote.",
+    title: "Victorian Front Doors & Victorian Style Doors",
+    description: "Victorian front doors made to measure for period homes. Victorian doors with decorative glass, traditional panels and strong locks. Get a quote.",
     images: [DEFAULT_OG_IMAGE.url],
   },
 };

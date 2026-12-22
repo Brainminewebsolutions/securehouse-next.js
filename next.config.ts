@@ -131,9 +131,11 @@ const nextConfig: NextConfig = {
           "/do-decorative-elements-compromise-fire-door-functionality", "/the-fire-door-guide-installation-maintenance-and-inspections",
           "/how-to-retrofit-fire-doors-in-historic-buildings", "/fire-door-certification-explained-for-uk-property-owners",
           "/balancing-aesthetics-and-safety-fire-doors-in-uk-architectural-design",
+          "/when-to-use-double-fire-doors-for-extra-protection",
         ],
         "/doors/fire-resistant-doors/",
       ),
+      ...legacy(["/fire-door-training-requirements-for-uk-construction-teams"], "/blog/fire-door-installation/"),
       ...legacy(
         ["/security-specialist/security-grilles"],
         "/grilles-shutters/",

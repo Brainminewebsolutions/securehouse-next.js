@@ -6,20 +6,20 @@ import GarageDoorsContent from "@/components/garage-doors/GarageDoorsContent";
 import { DEFAULT_OG_IMAGE } from "../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "Secure Garage Doors | High Security Garage Doors UK",
+  title: "Secure Garage Doors for UK Homes | Secure House",
   description: "Secure garage doors built to resist forced entry, including roller garage doors and high security options. Request a quote.",
   alternates: {
     canonical: "https://secure-house.co.uk/garage-doors/",
   },
   openGraph: {
-    title: "Secure Garage Doors | High Security Garage Doors UK",
+    title: "Secure Garage Doors for UK Homes | Secure House",
     description: "Secure garage doors built to resist forced entry, including roller garage doors and high security options. Request a quote.",
     url: "https://secure-house.co.uk/garage-doors/",
     images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Secure Garage Doors | High Security Garage Doors UK",
+    title: "Secure Garage Doors for UK Homes | Secure House",
     description: "Secure garage doors built to resist forced entry, including roller garage doors and high security options. Request a quote.",
     images: [DEFAULT_OG_IMAGE.url],
   },

@@ -16,6 +16,27 @@ export default function SeoContent() {
           </P>
         </div>
       </Section>
+
+      <Section>
+        <div className={styles.narrow}>
+          <Head title="Exterior French doors and patio French doors" />
+          <P>
+            Exterior French doors open the back of the house to the garden and bring in natural light. As patio French doors they need a secure central meeting point, multipoint locking and security glazing, with side panels if the opening is wide.
+          </P>
+          <P>
+            For energy efficiency, look for insulated frames, sealed double glazing and tight weather seals. Colours can be chosen from the RAL range, including anthracite grey.
+          </P>
+        </div>
+      </Section>
+
+      <Section tone="cream">
+        <div className={styles.narrow}>
+          <Head title="French doors compared with other patio doors" />
+          <P>
+            uPVC French doors are a common budget choice. Sliding patio doors and bifold doors suit wider openings. When comparing what is cost effective over time, weigh the lock specification, frame strength and glazing alongside the price.
+          </P>
+        </div>
+      </Section>
     </>
   );
 }

@@ -47,6 +47,18 @@ export default function SeoContent() {
           </P>
         </div>
       </Section>
+
+      <Section>
+        <div className={styles.narrow}>
+          <Head title="Side panels and Victorian internal doors" />
+          <P>
+            Side panels and a fanlight widen a narrow entrance and bring daylight into the hallway while keeping the Victorian proportions. Choose toughened or laminated glass where the panels sit close to the lock.
+          </P>
+          <P>
+            If you want the hallway to match, ask about Victorian internal doors with the same panel layout and ironmongery as the front door.
+          </P>
+        </div>
+      </Section>
     </>
   );
 }

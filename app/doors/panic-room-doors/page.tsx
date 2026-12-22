@@ -24,22 +24,22 @@ import LetsSecurePropertyTogether from "@/components/doors/panic-room-doors/Lets
 import { DEFAULT_OG_IMAGE } from "../../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "Safe Room & Panic Room Doors for Ultimate Security | UK Made",
+  title: "Panic Room, Safe Room & Vault Doors | UK Made",
   description:
-    "Looking for top-grade Safe Room or Panic Room Doors? Explore UK-engineered solutions for maximum security, durability & protection. Built to resist threats.",
+    "Vault door, safe room and panic room door solutions engineered in the UK for security and durability. Built to resist threats. Free consultation.",
   alternates: {
     canonical: "https://secure-house.co.uk/doors/panic-room-doors/",
   },
   openGraph: {
-    title: "Safe Room & Panic Room Doors for Ultimate Security | UK Made",
-    description: "Looking for top-grade Safe Room or Panic Room Doors? Explore UK-engineered solutions for maximum security, durability & protection. Built to resist threats.",
+    title: "Panic Room, Safe Room & Vault Doors | UK Made",
+    description: "Vault door, safe room and panic room door solutions engineered in the UK for security and durability. Built to resist threats. Free consultation.",
     url: "https://secure-house.co.uk/doors/panic-room-doors/",
     images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Safe Room & Panic Room Doors for Ultimate Security | UK Made",
-    description: "Looking for top-grade Safe Room or Panic Room Doors? Explore UK-engineered solutions for maximum security, durability & protection. Built to resist threats.",
+    title: "Panic Room, Safe Room & Vault Doors | UK Made",
+    description: "Vault door, safe room and panic room door solutions engineered in the UK for security and durability. Built to resist threats. Free consultation.",
     images: [DEFAULT_OG_IMAGE.url],
   },
 };

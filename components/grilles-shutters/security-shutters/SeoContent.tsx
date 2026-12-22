@@ -48,6 +48,24 @@ export default function SeoContent() {
           </P>
         </div>
       </Section>
+
+      <Section>
+        <div className={styles.narrow}>
+          <Head title="Shop security shutters" />
+          <P>
+            Shop security shutters protect glazing and entrances outside trading hours. A roller shutter door or window shutter with powder coated slats resists weather and daily wear, and electric operation makes opening and closing quick for staff.
+          </P>
+        </div>
+      </Section>
+
+      <Section tone="cream">
+        <div className={styles.narrow}>
+          <Head title="Window security shutters: manual and electric controls" />
+          <P>
+            Window security shutters can have manual operating gear, such as a crank, or a motor. With a motor, ask about a manual override so the shutter can still be opened in a power cut. Smooth operation depends on accurate measuring and fitting, and maximum security on the slats, guide rails and locking working together.
+          </P>
+        </div>
+      </Section>
     </>
   );
 }

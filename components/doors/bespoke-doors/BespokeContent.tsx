@@ -89,8 +89,8 @@ export default function BespokeContent() {
         <div className={styles.narrow}>
           <Head title="Fire doors and internal doors" />
           <P>
-            Fire doors protect escape routes and slow the spread of fire between rooms. We also make internal doors to
-            suit your interior scheme. To measure internal doors correctly, record the height and width at three points,
+            Fire doors protect escape routes and slow the spread of fire between rooms. We also make bespoke internal doors
+            to suit your interior scheme. To measure internal doors correctly, record the height and width at three points,
             check the frame is square and note the thickness of the wall. Our team can confirm measurements before
             production.
           </P>

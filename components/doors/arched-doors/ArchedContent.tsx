@@ -44,7 +44,11 @@ export default function ArchedContent() {
         <div className={styles.narrow}>
           <Head title="What are arched doors?" />
           <P>
-            An arched door, also called a round-top door or arched front door, has a curved or rounded top profile rather
+            Arched doorway doors are made to follow the curve of the opening. A steel-reinforced arched door gives period
+            character and peace of mind, and is an alternative to a standard composite door where the head is curved.
+          </P>
+          <P>
+            An arched door, also called a round-top door, arched front door or curved front door, has a curved or rounded top profile rather
             than the flat header of a standard rectangular door. The most common arch profiles are:
           </P>
           <Bullets
@@ -111,7 +115,7 @@ export default function ArchedContent() {
           numbered={false}
           items={[
             { title: "Steel-framed arched doors", text: "Frames up to 115mm thick give our steel-framed arched doors the strength to resist forced entry from crowbars, hammers and heavy-duty tools, while keeping an elegant, refined appearance." },
-            { title: "Glazing options", text: "Choose from clear, frosted, toughened, laminated, decorative or stained glass panels. Glazing can be incorporated into the arch head, side panels, or within the door leaf – or combined across all three for a fully glazed entrance." },
+            { title: "Glazing options", text: "Choose from clear, frosted, toughened, laminated, stained or decorative glass panels. Glazing can be incorporated into the arch head, side panels, or within the door leaf – or combined across all three for a fully glazed entrance." },
             { title: "Colours and finishes", text: "Available across the full RAL colour range, with powder coat, satin and gloss finish options. Timber-effect cladding is also available for properties where a warmer, more traditional look is required – without sacrificing the strength of a steel core." },
             { title: "Door hardware", text: "Hardware is chosen to suit your style – from period-inspired handles and knockers in brass, chrome or antique black, to contemporary lever handles and smart electronic locking systems." },
             {

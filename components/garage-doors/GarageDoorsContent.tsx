@@ -148,6 +148,18 @@ export default function GarageDoorsContent() {
         </div>
       </Section>
 
+      <Section tone="cream">
+        <div className={styles.narrow}>
+          <Head title="Security ratings, finishes and double garage doors" />
+          <P>
+            Ask which security ratings apply to the door and lock you are considering, and compare them with our <Link href="/security-levels/">security levels</Link>. Powder coated finishes resist weathering and can be matched to your front door.
+          </P>
+          <P>
+            Wide openings and double doors need extra fixing points so the panels stay rigid. Getting the specification right gives peace of mind for the car, tools and the route into the house.
+          </P>
+        </div>
+      </Section>
+
       <Section center>
         <Head title="Not Sure Where to Start?" />
         <P>

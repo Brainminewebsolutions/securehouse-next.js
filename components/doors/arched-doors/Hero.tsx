@@ -26,7 +26,7 @@ export default function Hero() {
                                 className="fusion-title-heading title-heading-center fusion-responsive-typography-calculated"
                                 style={{ fontFamily: 'var(--awb-typography1-font-family)', fontWeight: 'var(--awb-typography1-font-weight)', fontStyle: 'var(--awb-typography1-font-style)', margin: '0', letterSpacing: 'var( --awb-typography1-letter-spacing )', textTransform: 'var( --awb-typography1-text-transform )', fontSize: '1em', '--fontSize': '44', lineHeight: 'var(--awb-typography1-line-height)' } as unknown as React.CSSProperties}
                               >
-                                {`Arched Doors Made to Measure for Period and Modern Homes`}
+                                {`Arched Doors and Arched Front Doors Made to Measure`}
                               </h1>
                             </div>
                           </div>

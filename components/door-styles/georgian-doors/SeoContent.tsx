@@ -53,6 +53,18 @@ export default function SeoContent() {
           />
         </div>
       </Section>
+
+      <Section>
+        <div className={styles.narrow}>
+          <Head title="Georgian style front doors for period properties" />
+          <P>
+            Georgian architecture relies on proportion, so doors fitting a period property should follow the height, width and panel rhythm of the original opening. We offer a wide range of designs, from a plain traditional door to one with a fanlight and side panels.
+          </P>
+          <P>
+            Georgian front doors are traditionally timber. If you are choosing today, ask what the core is made of, whether a timber core or a steel-reinforced one, and how it affects security and heat retention.
+          </P>
+        </div>
+      </Section>
     </>
   );
 }

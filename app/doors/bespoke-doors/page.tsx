@@ -11,7 +11,7 @@ import { DEFAULT_OG_IMAGE } from "../../../lib/seo";
 
 const TITLE = "Bespoke Doors and Front Door Manufacturers | Secure House";
 const DESCRIPTION =
-  "Bespoke front doors made to your size, style and security level by specialist UK door manufacturers. See our process and projects. Free consultation today.";
+  "Bespoke doors and front doors made to your size, style and security level by specialist UK door manufacturers. See our projects. Free consultation today.";
 
 export const metadata: Metadata = {
   title: TITLE,

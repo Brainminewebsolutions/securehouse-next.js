@@ -31,23 +31,23 @@ import { Conclusion } from "@/components/seo-content/SeoBlocks";
 import { DEFAULT_OG_IMAGE } from "../../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "Security Roller Shutters & Security Shutters for Windows",
+  title: "Window & Shop Security Shutters | Security Roller Shutters",
   description:
-    "Security roller shutters for windows and doors, manual or electric operated, in custom colours. Request a free quote today.",
+    "Security shutters for windows, doors and shop fronts. Security roller shutters, manual or electric, in custom colours. Request a free quote today.",
   alternates: {
     canonical:
       "https://secure-house.co.uk/grilles-shutters/security-shutters/",
   },
   openGraph: {
-    title: "Security Roller Shutters & Security Shutters for Windows",
-    description: "Security roller shutters for windows and doors, manual or electric operated, in custom colours. Request a free quote today.",
+    title: "Window & Shop Security Shutters | Security Roller Shutters",
+    description: "Security shutters for windows, doors and shop fronts. Security roller shutters, manual or electric, in custom colours. Request a free quote today.",
     url: "https://secure-house.co.uk/grilles-shutters/security-shutters/",
     images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Security Roller Shutters & Security Shutters for Windows",
-    description: "Security roller shutters for windows and doors, manual or electric operated, in custom colours. Request a free quote today.",
+    title: "Window & Shop Security Shutters | Security Roller Shutters",
+    description: "Security shutters for windows, doors and shop fronts. Security roller shutters, manual or electric, in custom colours. Request a free quote today.",
     images: [DEFAULT_OG_IMAGE.url],
   },
 };
